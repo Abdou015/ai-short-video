@@ -1,6 +1,6 @@
 # AI Short Video
 
-A starter repository for creating polished short-form videos for YouTube Shorts, TikTok, and Instagram Reels using GitHub Copilot agents and skills.
+A starter repository for creating polished short-form videos for YouTube Shorts, TikTok, and Instagram Reels using GitHub Copilot or Claude Code.
 
 ## Included
 
@@ -8,7 +8,19 @@ A starter repository for creating polished short-form videos for YouTube Shorts,
 - **Video Editor agent**: implements editing timelines, overlays, subtitles, exports, and quality checks.
 - **Short Video Production skill**: reusable guidance for scripting, FFmpeg, captions, and platform export specs.
 
-## Copilot locations
+## Claude Code
+
+Open this repository as a project in Claude Code. The Claude-compatible agents and skill are in:
+
+- `.claude/agents/video-director.md`
+- `.claude/agents/video-editor.md`
+- `.claude/skills/short-video-production/SKILL.md`
+
+Use `@video-director` to plan a video, `@video-editor` to implement the edit, and `/short-video-production` to apply the production workflow. Claude Code can also list project agents with `/agents`.
+
+## GitHub Copilot
+
+The Copilot agent and skill files are in:
 
 - `.github/agents/video-director.agent.md`
 - `.github/agents/video-editor.agent.md`
